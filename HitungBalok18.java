@@ -1,8 +1,6 @@
-package Jobsheet11;
-
 import java.util.Scanner;
 
-public class HitungBalokNoAbsen {
+public class HitungBalok18 {
     static int hitungLuas(int pjg, int lb) {
         int Luas = pjg * lb;
         return Luas;
